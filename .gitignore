@@ -1,0 +1,45 @@
+# Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio cache
+.vs/
+*.user
+*.suo
+
+# Build artifacts
+*.cache
+*.pdb
+*.mdb
+*.log
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+
+# Auto-generated files
+*.Designer.cs
+*.Generated.cs
+
+# Publish
+publish/
+*.Publish.xml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# ReSharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
